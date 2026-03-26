@@ -1,0 +1,8 @@
+{
+  "extends": "tsconfig.json",
+  "compilerOptions": {
+    "allowJs": true,
+    "moduleResolution": "bundler"
+  },
+  "include": ["src", "vitest.config.ts"]
+}
